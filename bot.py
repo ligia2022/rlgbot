@@ -3,7 +3,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 import os
 
 # TOKEN ahora se obtiene de variable de entorno
-TOKEN = os.getenv("TOKEN")
+TOKEN = os.getenv("8342783818:AAEna2YS62d3vADpKmCWZrja7uttjEdcGvk")
 
 if not TOKEN:
     raise ValueError("❌ No se encontró la variable de entorno TOKEN")
@@ -31,3 +31,4 @@ if __name__ == "__main__":
     app.add_handler(CommandHandler("start", start))
     print("🤖 Bot CNT en ejecución...")
     app.run_polling()
+
